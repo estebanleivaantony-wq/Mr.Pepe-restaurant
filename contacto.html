@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Contacto - Mr. Pepe</title>
+  <link rel="stylesheet" href="contacto.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="brand">
+      <div class="logo">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAW2WFAlTLGokGppa-VWNio4qIIh4n8LwY7Q&s" width="50" alt="Logo">
+      </div>
+      <div class="brand-text">
+        <h1>Mr. Pepe</h1>
+        <small>El rey del broaster</small>
+      </div>
+    </div>
+
+    <nav class="nav" aria-label="Principal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="menu.html">Menú</a></li>
+        <li><a href="pedidos.html">Pedidos</a></li>
+        <li><a href="contacto.html" class="active">Contacto</a></li>
+      </ul>
+    </nav>
+
+    <div class="encabezado-redes">
+      <a href="https://facebook.com" target="_blank"><img src="https://www.svgrepo.com/show/475647/facebook-color.svg" alt="Facebook"></a>
+      <a href="https://youtube.com" target="_blank"><img src="https://www.svgrepo.com/show/475700/youtube-color.svg" alt="YouTube"></a>
+      <a href="https://instagram.com" target="_blank"><img src="https://www.svgrepo.com/show/452229/instagram-1.svg" alt="Instagram"></a>
+      <a href="https://www.tiktok.com" target="_blank"><img src="https://www.svgrepo.com/show/303156/tiktok-icon-white-1-logo.svg" alt="TikTok"></a>
+    </div>
+
+    <div class="header-actions">
+      <button id="userBtn" class="btn icon">👤</button>
+      <button id="cartBtn" class="btn icon cart-btn">🛒 <span id="cartCount">0</span></button>
+    </div>
+  </header>
+
+  <!-- Overlay y carrito -->
+  <div id="overlay" class="overlay hidden"></div>
+  <aside id="cartModal" class="cart-modal hidden"></aside>
+
+  <!-- Main -->
+  <main class="container">
+    <!-- Info -->
+    <section class="contacto-info">
+      <h2>Contáctanos</h2>
+      <p>¿Tienes dudas, consultas o sugerencias? Escríbenos y nos pondremos en contacto contigo.</p>
+    </section>
+
+    <!-- Grid contacto -->
+    <section class="contacto-grid">
+      <!-- Formulario -->
+      <form id="contactForm" class="contact-form">
+        <label>Nombre <input type="text" id="cName" required></label>
+        <label>Teléfono <input type="tel" id="cPhone" required></label>
+        <label>Correo <input type="email" id="cEmail" required></label>
+        <label>Mensaje <textarea id="cMessage" required></textarea></label>
+        <button type="submit" class="btn primary">Enviar</button>
+      </form>
+
+      <!-- Mapa -->
+      <div class="map">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d976.4604658415152!2d-75.50127743047369!3d-11.776182886399505!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x910ecddcb0148975%3A0x5e93d929c683130f!2sPolleria%20Mister%20Pepe!5e0!3m2!1ses!2spe!4v1757136017036!5m2!1ses!2spe" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </section>
+
+    <!-- Reseñas -->
+    <section class="reseñas">
+      <h2>Reseñas de nuestros clientes</h2>
+      <form id="reviewForm" class="review-form">
+        <label>Nombre <input type="text" id="rName" required></label>
+        <label>Calificación
+          <select id="rStars" required>
+            <option value="5">⭐⭐⭐⭐⭐ (5)</option>
+            <option value="4">⭐⭐⭐⭐ (4)</option>
+            <option value="3">⭐⭐⭐ (3)</option>
+            <option value="2">⭐⭐ (2)</option>
+            <option value="1">⭐ (1)</option>
+          </select>
+        </label>
+        <label>Comentario <textarea id="rComment" required></textarea></label>
+        <button type="submit" class="btn primary">Enviar reseña</button>
+      </form>
+
+      <div id="reviewsList" class="reviews-list"></div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div>© 2025 Mr. Pepe - Jauja</div>
+  </footer>
+
+  <script src="contacto.js"></script>
+</body>
+</html>

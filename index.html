@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>Mr. Pepe - El rey del broaster</title>
+  <link rel="stylesheet" href="index.CSS">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍗</text></svg>">
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="brand">
+      <div class="logo"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAW2WFAlTLGokGppa-VWNio4qIIh4n8LwY7Q&s" width="50px" alt=""> </div>
+      <div class="brand-text">
+        <h1>Mr. Pepe</h1>
+        <small>El rey del broaster</small>
+      </div>
+    </div>
+
+    <nav class="nav" aria-label="Principal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="menu.html">Menú</a></li>
+        <li><a href="pedidos.html">Pedidos</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+
+    
+        <div class="encabezado-redes">
+            <a href="https://facebook.com" target="_blank">
+                <img src="https://www.svgrepo.com/show/475647/facebook-color.svg" alt="Facebook">
+            </a>
+            <a href="https://youtube.com" target="_blank">
+                <img src="https://www.svgrepo.com/show/475700/youtube-color.svg" alt="YouTube">
+            </a>
+            <a href="https://instagram.com" target="_blank">
+                <img src="https://www.svgrepo.com/show/452229/instagram-1.svg" alt="Instagram">
+            </a>
+            <a href="https://www.tiktok.com" target="_blank">
+                <img src="https://www.svgrepo.com/show/303156/tiktok-icon-white-1-logo.svg" alt="TikTok">
+            </a>
+        </div>
+
+    <div class="header-actions">
+      <button id="userBtn" class="btn icon">👤</button>
+      <button id="cartBtn" class="btn icon cart-btn">🛒 <span id="cartCount">0</span></button>
+    </div>
+  </header>
+
+  <!-- Overlay -->
+  <div id="overlay" class="overlay hidden" aria-hidden="true"></div>
+
+  <!-- Carrito -->
+  <aside id="cartModal" class="cart-modal hidden" aria-hidden="true"></aside>
+
+  <!-- Modal usuario -->
+  <div id="userModal" class="modal hidden" aria-hidden="true">
+    <div class="modal-card">
+      <h3>Registro / Iniciar sesión</h3>
+      <label>Nombre
+        <input id="userName" type="text" placeholder="Tu nombre" required>
+      </label>
+      <label>Teléfono
+        <input id="userPhone" type="tel" placeholder="9XXXXXXXX">
+      </label>
+      <div class="modal-actions">
+        <button id="saveUser" class="btn primary">Guardar</button>
+        <button id="closeUser" class="btn alt">Cerrar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main -->
+  <main class="container">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-left">
+        <h2>Bienvenido a <strong>Mr. Pepe</strong></h2>
+        <p>El rey del broaster en Jauja. Combos familiares, parrillas, jugos y postres caseros.</p>
+        <div class="hero-buttons">
+          <a class="btn primary" href="menu.html">Ver Menú</a>
+          <a class="btn" href="pedidos.html">Ver pedido</a>
+        </div>
+        <div class="mini-info">
+          <div class="info-item"><strong>Horario:</strong> 10:00 - 22:00</div>
+          <div class="info-item"><strong>Dirección:</strong> Jirón Bolognesi, Jauja</div>
+        </div>
+      </div>
+      <div class="hero-right">
+        <img src="https://jameaperu.com/assets/images/pollo-broaster_800x534.webp" alt="Pollo broaster Mr. Pepe">
+      </div>
+    </section>
+
+    <!-- KPI -->
+    <section class="kpi-section">
+      <div class="kpi"><h2>🐔 120</h2><p>Pollos vendidos hoy</p></div>
+      <div class="kpi"><h2>😁 95%</h2><p>Clientes felices</p></div>
+      <div class="kpi"><h2>⏱️ 30 min</h2><p>Tiempo de entrega</p></div>
+      <div class="kpi"><h2>💳 100%</h2><p>Pago seguro</p></div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div> © 2025 Mr. Pepe - Jauja</div>
+    </div>
+  </footer>
+
+  <script src="index.js"></script>
+
+</body>
+</html>

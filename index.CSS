@@ -1,0 +1,108 @@
+.encabezado-redes {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 10px 0;
+}
+
+.encabezado-redes img {
+    width: 25px;
+    height: 25px;
+}
+
+/* Reset */
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{height:100%}
+body{font-family:Arial, sans-serif;display:flex;flex-direction:column;min-height:100vh;background:#fffdf8;color:#222}
+
+/* Header */
+.site-header{display:flex;justify-content:space-between;align-items:center;padding:1rem 2rem;background:#ffedd5;border-bottom:1px solid #f3e6d6;position:sticky;top:0;z-index:40}
+.brand{display:flex;align-items:center;gap:0.5rem}
+.logo{font-size:2rem}
+.brand-text h1{font-size:1.2rem}
+.brand-text small{font-size:0.8rem;color:#7a5a3a}
+.nav ul{list-style:none;display:flex;gap:1rem}
+.nav a{text-decoration:none;color:#3a2b1f;font-weight:600}
+.header-actions{display:flex;gap:0.5rem}
+.btn{background:#fff;border:1px solid #ecd9c3;padding:0.5rem 1rem;border-radius:8px;cursor:pointer}
+.btn.primary{background:#ff6b00;color:#fff;border:none}
+.btn.alt{background:#eee}
+.cart-btn span{background:#ff6b00;color:#fff;padding:0 6px;border-radius:50%;font-size:0.8rem;margin-left:0.3rem}
+
+/* Hero */
+.container{flex:1;max-width:1200px;margin:auto;padding:1rem}
+.hero{display:grid;grid-template-columns:1fr;gap:1rem;align-items:center}
+.hero-left h2{font-size:1.5rem}
+.hero-right img{width:100%;border-radius:12px}
+.hero-buttons{margin:1rem 0;display:flex;gap:1rem;flex-wrap:wrap}
+.info-item{background:#fff;padding:0.5rem;border:1px solid #eee;border-radius:6px}
+
+/* KPI */
+.kpi-section{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1rem;margin-top:2rem;background:#fff8f0;padding:1.5rem;text-align:center}
+.kpi h2{color:#ff6600}
+
+/* Footer */
+.site-footer{background:#000;color:#fff;padding:1rem;margin-top:auto}
+.footer-inner{max-width:1200px;margin:auto;display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+
+/* Cart modal */
+.cart-modal{position:fixed;top:70px;right:20px;width:360px;max-height:70vh;overflow:auto;background:#fff;padding:1rem;border-radius:10px;box-shadow:0 4px 20px rgba(0,0,0,0.3);z-index:1001}
+.cart-item{display:flex;gap:0.5rem;align-items:center;padding:0.5rem 0;border-bottom:1px solid #eee}
+.cart-item img{width:50px;height:50px;object-fit:cover;border-radius:8px}
+.cart-controls{display:flex;gap:0.3rem;align-items:center}
+
+/* Modal usuario */
+.modal{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;z-index:1002}
+.modal-card{background:#fff;padding:1.5rem;border-radius:10px;width:300px;box-shadow:0 4px 20px rgba(0,0,0,0.3)}
+.modal-card input{width:100%;padding:0.5rem;margin-top:0.5rem;margin-bottom:0.5rem;border:1px solid #ddd;border-radius:6px}
+.modal-actions{display:flex;justify-content:flex-end;gap:0.5rem;margin-top:1rem}
+
+/* Overlay */
+.overlay{position:fixed;inset:0;background:rgba(0,0,0,0.5);z-index:1000}
+.hidden{display:none}
+
+/* Responsive */
+@media(min-width:768px){.hero{grid-template-columns:1fr 1fr}}
+
+/* Estilos para controles del carrito */
+.cart-controls button {
+  background: #f0f0f0;
+  border: none;
+  border-radius: 50%;
+  width: 28px;
+  height: 28px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.2s;
+}
+.cart-controls button:hover {
+  background: #007BFF;
+  color: #fff;
+}
+
+.cart-item button[data-act="del"] {
+  background: #ff4d4d;
+  color: white;
+  border-radius: 6px;
+  width: auto;
+  padding: 2px 8px;
+}
+
+/* Botones de acciones finales del carrito */
+#clearCart, #payCart, #closeCart {
+  display: inline-block;
+  margin: 5px;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s;
+}
+#clearCart { background: #ff4d4d; color: #fff; }
+#closeCart { background: #6c757d; color: #fff; }
+
+#clearCart:hover { background: #cc0000; }
+#closeCart:hover { background: #555; }

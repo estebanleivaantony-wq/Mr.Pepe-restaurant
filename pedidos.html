@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Pedidos - Mr. Pepe</title>
+  <link rel="stylesheet" href="pedidos.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="brand">
+      <div class="logo">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAW2WFAlTLGokGppa-VWNio4qIIh4n8LwY7Q&s" width="50" alt="Logo">
+      </div>
+      <div class="brand-text">
+        <h1>Mr. Pepe</h1>
+        <small>El rey del broaster</small>
+      </div>
+    </div>
+
+    <nav class="nav" aria-label="Principal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="menu.html">Menú</a></li>
+        <li><a href="pedidos.html" class="active">Pedidos</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+
+    <div class="encabezado-redes">
+      <a href="https://facebook.com" target="_blank">
+        <img src="https://www.svgrepo.com/show/475647/facebook-color.svg" alt="Facebook">
+      </a>
+      <a href="https://youtube.com" target="_blank">
+        <img src="https://www.svgrepo.com/show/475700/youtube-color.svg" alt="YouTube">
+      </a>
+      <a href="https://instagram.com" target="_blank">
+        <img src="https://www.svgrepo.com/show/452229/instagram-1.svg" alt="Instagram">
+      </a>
+      <a href="https://www.tiktok.com" target="_blank">
+        <img src="https://www.svgrepo.com/show/303156/tiktok-icon-white-1-logo.svg" alt="TikTok">
+      </a>
+    </div>
+
+    <div class="header-actions">
+      <button id="userBtn" class="btn icon">👤</button>
+      <button id="cartBtn" class="btn icon cart-btn">🛒 <span id="cartCount">0</span></button>
+    </div>
+  </header>
+
+  <!-- Overlay -->
+  <div id="overlay" class="overlay hidden"></div>
+
+  <!-- Modal carrito -->
+  <aside id="cartModal" class="cart-modal hidden"></aside>
+
+  <!-- Modal usuario -->
+  <div id="userModal" class="modal hidden">
+    <div class="modal-card">
+      <h3>Registro / Iniciar sesión</h3>
+      <label>Nombre <input id="userName" type="text"></label>
+      <label>Teléfono <input id="userPhone" type="tel"></label>
+      <div class="modal-actions">
+        <button id="saveUser" class="btn primary">Guardar</button>
+        <button id="closeUser" class="btn alt">Cerrar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main -->
+  <main class="container">
+    <!-- Columna izquierda -->
+    <section class="pedido">
+      <h2>Tu pedido</h2>
+      <table id="pedidoTable">
+        <thead>
+          <tr>
+            <th>Producto</th>
+            <th>Cant.</th>
+            <th>Precio</th>
+            <th>Subtotal</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+      <div class="pedido-totales">
+        <button id="vaciarPedido" class="btn danger">Vaciar</button>
+        <div class="totales">
+          <p>Subtotal: <span id="subtotal">S/ 0.00</span></p>
+          <p>Delivery: <span id="delivery">S/ 0.00</span></p>
+          <p><strong>Total: <span id="total">S/ 0.00</span></strong></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Columna derecha -->
+    <section class="checkout">
+      <h2>Checkout del pedido</h2>
+      <div class="modo-entrega">
+        <label><input type="radio" name="deliveryMode" value="local" checked> Comer en local</label>
+        <label><input type="radio" name="deliveryMode" value="delivery"> Delivery</label>
+      </div>
+
+      <form id="checkoutForm">
+        <div class="row">
+          <label>Nombre <input type="text" id="cName" required></label>
+          <label>Teléfono <input type="tel" id="cPhone" required></label>
+        </div>
+        <div class="row delivery-only hidden">
+          <label>Dirección <input type="text" id="cAddress"></label>
+        </div>
+        <div class="row delivery-only hidden">
+          <label>Distrito <input type="text" id="cDistrict"></label>
+          <label>Referencia <input type="text" id="cReference"></label>
+        </div>
+        <div class="row">
+          <label>Fecha <input type="date" id="cDate" required></label>
+          <label>Hora <input type="time" id="cTime" required></label>
+        </div>
+        <div class="row">
+          <label>DNI <input type="text" id="cDni"></label>
+        </div>
+        <label>Notas <textarea id="cNotes"></textarea></label>
+
+        <button type="submit" id="confirmarPedido" class="btn primary">Confirmar pedido</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div>© 2025 Mr. Pepe - Jauja</div>
+  </footer>
+
+  <!-- librería pdfmake -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.2.7/pdfmake.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.2.7/vfs_fonts.js"></script>
+  <script src="pedidos.js"></script>
+</body>
+</html>

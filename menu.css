@@ -1,0 +1,113 @@
+@import url("index.CSS");
+
+/* Título */
+.section-title {
+  text-align: center;
+  margin: 1.5rem 0;
+  font-size: 1.8rem;
+  color: #ff6600;
+}
+
+/* Filtros */
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin: 1rem 0 2rem;
+  justify-content: center;
+}
+.filters input,
+.filters select {
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+/* Grid menú */
+.grid-menu {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 productos por fila */
+  gap: 1.5rem;
+}
+
+/* Responsivo */
+@media (max-width: 1024px) {
+  .grid-menu {
+    grid-template-columns: repeat(2, 1fr); /* 2 por fila en tablet */
+  }
+}
+@media (max-width: 600px) {
+  .grid-menu {
+    grid-template-columns: 1fr; /* 1 por fila en móvil */
+  }
+}
+
+/* Tarjeta */
+.card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  padding: 1rem;
+  text-align: center;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+.card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 0.5rem;
+}
+.card h3 {
+  margin: 0.3rem 0;
+}
+.card .category {
+  font-size: 0.8rem;
+  background: #eee;
+  padding: 2px 6px;
+  border-radius: 6px;
+  margin-bottom: 0.5rem;
+  display: inline-block;
+}
+.card .price {
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  color: #3a2b1f;
+}
+.card .quantity {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+.card .quantity button {
+  width: 30px;
+  height: 30px;
+  border: none;
+  background: #ff6600;
+  color: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.card .addCart {
+  background: #e53935;
+  color: white;
+  border: none;
+  padding: 0.6rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+.card .badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: gold;
+  color: #000;
+  font-size: 0.75rem;
+  padding: 2px 6px;
+  border-radius: 6px;
+}
